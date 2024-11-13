@@ -1,4 +1,4 @@
 Welcome to the Death and the Digital Estate CG wiki!
 
-* Meeting Agendas
-* Meeting Minutes
+* [Meeting agendas and minutes](https://github.com/deansaxe/death-and-the-digital-estate/wiki/DADE-CG-Meeting-Minutes)
+
