@@ -3,7 +3,7 @@ DADE CG meeting minutes will be archived in GitHub and linked here in reverse ch
 
 * February 21, 2025
   * [Agenda](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9002%E2%80%9021-Agenda)
-  * [Minutes]()
+  * [Minutes](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9002%E2%80%9021-Minutes)
 
 
 * February 5, 2025
