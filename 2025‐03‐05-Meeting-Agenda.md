@@ -9,29 +9,19 @@
 
 * Agenda bashing
 
-* Review recent articles posted in Slack
-  * Dead man walking: Judge tells man he’s still legally dead: https://www.reviewjournal.com/news/nation-and-world/dead-man-walking-judge-tells-man-hes-still-legally-dead/
-
-  * Data of four dead British teens may have been removed, says TikTok https://www.bbc.co.uk/news/articles/c5yv4j8rzzzo
-
-
-  * Declared dead by Service Canada, N.B. woman still trying to get life back https://www.cbc.ca/news/canada/new-brunswick/live-woman-declared-dead-service-canada-1.7451371
-
-
-  * Hacker News Discussion n digital estate https://news.ycombinator.com/item?id=42991112
-
-  * Podcast - What Happens to Your Digital Footprint When You Die https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/a03fc986-96cf-11ef-aa1b-0f7c30ea3f14
+* Review recent articles / links posted in Slack
+  * NokBox - https://www.thenokbox.com/
+  * Digital Legacy Association - https://digitallegacyassociation.org
 
 * Capturing Use Cases - 10 minutes
-  * 
 
 * Terminology & Cultural Sensitivity
-  * How do we manage the differences between how different people & cultures discuss death?
+  * How do we manage the differences between how different people & cultures discuss the passing of an individual?
 
 * Outlining the White Paper for Cyber Security Awareness Month 
-1  * Proposal
+1  * [Proposal](https://docs.google.com/document/d/1n6sSsQ-pmWeXlLfepg2X3YWgQd4RGXA1_q9uSrNUeQc/edit?tab=t.0#heading=h.v46rjdbet3x3)
     * High level content
     * Blog - smaller, focused pieces
     * Whitepaper - Long form
-  * 
+ 
 
