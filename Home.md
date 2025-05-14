@@ -10,7 +10,7 @@ DADE Meetings alternate between two time slots, meeting once every two weeks:
 
 All meeting information is available on the [OpenID Foundation Calendar](https://openid.net/calendar/) 
 
-Notepad for minutes: TBD
+Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw
 
 ## Next Meetings
 
