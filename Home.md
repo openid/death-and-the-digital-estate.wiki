@@ -18,7 +18,7 @@ Notepad for minutes: TBD
 - 2025-05-28 3:00 PM PDT - Agenda TBD
 - 2025-06-13 7:00 AM PDT - Agenda TBD
 
-## Meeting Notes
+## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order.
 
 - [April 30, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9004%E2%80%9030-Minutes)
