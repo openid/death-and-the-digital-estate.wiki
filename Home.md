@@ -4,21 +4,24 @@
 
 DADE Meetings alternate between two time slots, meeting once every two weeks:
 
-- Wednesday at 3 PM Pacific Time
-- Friday at 7am Pacific Time 
+- Wednesday at 3PM Pacific Time
+- Friday at 7AM Pacific Time 
 - [Pacific Time](https://time.is/PT) is GMT-8 during North American winter (roughly end of October to early March), GMT-7 during summer
 
 All meeting information is available on the [OpenID Foundation Calendar](https://openid.net/calendar/) 
 
-Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw
+Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting's agenda will appear here in the days before a DADE CG meeting.
 
-## Next Meetings
+## Upcoming Meetings
 
-- 2025-05-28 3:00 PM PDT 
 - 2025-06-13 7:00 AM PDT 
+- 2025-06-25 3:00 PM PDT
+- 2025-07-11 7:00 AM PDT 
+- 2025-07-23 3:00 PM PDT
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order.
+- [May 28, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9005%E2%80%9028-Minutes)
 - [May 16, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9005%E2%80%9016-Minutes)
 - [April 30, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9004%E2%80%9030-Minutes)
 - [April 2, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9004%E2%80%9002-Minutes)
