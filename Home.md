@@ -20,8 +20,8 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 - 2025-07-23 3:00 PM PDT
 
 
-## Scratchpad for Organizing DADE Resources
-Please use this [resource list](https://github.com/openid/death-and-the-digital-estate/wiki/resources) to collect any relevant links, discussions, or information for DADE.
+## Organizing DADE Resources
+See the list of [resources](https://github.com/openid/death-and-the-digital-estate/wiki/Resources) where DADE CG is collecting relevant links, discussions, or information.  
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order.
