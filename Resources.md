@@ -1,6 +1,6 @@
-# Scratchpad for organizing DADE resources
+# DADE Resources
 
-To be moved to the DADE CG wiki (and probably further organized) eventually...
+A collection of DADE related resources.  In the future we will need to curate this list better.  If you see anything missing, file an issue.
 
 ## DADE CG promotion
 * What Happens to Your Data After You Die? EIC 2025 interview with The Paypers on [YouTube](https://www.youtube.com/watch?v=UkXLInFt0rs&list=PLAHx0q7WHPtQnCOONB4e6kT0tT2KbqHkB&index=3)
