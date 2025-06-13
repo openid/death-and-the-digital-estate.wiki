@@ -36,6 +36,7 @@ A collection of DADE related resources.  In the future we will need to curate th
 * [Consent Matrix](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
 
 ## Internet commentary
+* [Thousands of Dead People Got Student Aid, Trump Admin Finds](https://www.newsweek.com/thousands-dead-people-got-student-aid-trump-admin-finds-2080007) in Newsweek 2 June 2025
 * [Can Grief Bots Help Us Heal?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/95a21546-96f3-11ef-80c1-73ce627ecfb1) in Terms of Service podcast 8 April 2025
 * [5 Ways Estate Attorneys Can Bring Order to Their Clients’ Digital Asset Chaos](https://natlawreview.com/article/5-ways-estate-attorneys-can-bring-order-their-clients-digital-asset-chaos) in The National Law Review 21 March 2025 (by author from Eternal.me mentioned elsewhere)
 * [What Happens to Your Digital Footprint When You Die?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/a03fc986-96cf-11ef-aa1b-0f7c30ea3f14) in Terms of Service podcast 18 February 2025
