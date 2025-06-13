@@ -51,6 +51,7 @@ A collection of DADE related resources.  In the future we will need to curate th
 * [Never Say Die](https://cacm.acm.org/news/never-say-die/) in Communications of the ACM 14 April 2025
 * [You may think you have all the time in the world](https://www.linkedin.com/posts/debra-bassett-025a8b1_you-may-think-you-have-all-the-time-in-the-activity-7306600639634001920-DQI_/) on LinkedIn March 2025 by Debra Bassett, mentioned elsewhere
 * [How do I save my mom’s Delta Skymiles when she’s deceased?](https://www.reddit.com/r/awardtravel/comments/1jju0os/how_do_i_save_my_moms_delta_skymiles_when_shes/) on Reddit March 2025
+*[How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) (June 2025)
 
 ## Discussions held on #cg-dade
 ### Delegated authority mind map
