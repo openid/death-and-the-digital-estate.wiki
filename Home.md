@@ -14,7 +14,6 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings
 
-- 2025-07-11 7:00 AM PDT 
 - 2025-07-23 3:00 PM PDT
 
 
