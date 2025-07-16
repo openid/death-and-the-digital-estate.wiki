@@ -54,6 +54,10 @@ A collection of DADE related resources.  In the future we will need to curate th
 * [How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) (June 2025)
 * [Never Say Goodbye: AI Avatars and the Brave New Frontier of Life After Death](https://www.nytimes.com/interactive/2025/06/13/magazine/ai-avatar-life-death.html)
 * [Dead congressman promotes candidate for his seat on social media](https://www.axios.com/2025/06/24/gerry-connolly-james-walkinshaw-dead-social-media)
+* [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
+* [How to Prepare for Your Digital Afterlife](https://www.nytimes.com/2025/02/12/technology/personaltech/social-media-accounts-death.html)
+* [A Loved One Dies. No One Knows Their Passwords. Here’s What to Do.](https://www.nytimes.com/wirecutter/reviews/advice-password-recovery-after-death/)
+* [University of Colorado Boulder Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/)
 
 ## Discussions held on #cg-dade
 ### Delegated authority mind map
