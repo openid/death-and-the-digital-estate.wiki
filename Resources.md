@@ -17,6 +17,7 @@ A collection of DADE related resources.  In the future we will need to curate th
 * Bequest.com [digital vault service](https://bequest.com/digital-vault)
 * FinalDocx [service](https://finaldocx.ca) in Canada
 * [Permanent.org](https://permanent.org)
+* [I Live On](https://i-live-on.com/)
 * Eternal.me [platform](https://eternal.me)
     * Book by one of its principals, Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
 * OAuth Security Workshop Delegated Authorization [deck1] and [deck2](https://oidf.slack.com/archives/C07KQP3DMR7/p1744987476377149) and [notes](https://docs.google.com/document/d/1UycScHJP1yMhINdHLHLgoDwHLtIntHoUevmL3hjUJOA/edit?tab=t.0) on [OIDF Slack](https://oidf.slack.com/archives/C07KQP3DMR7/p1744987250593059)
