@@ -1,67 +1,69 @@
 # DADE Resources
 
-A collection of DADE related resources.  In the future we will need to curate this list better.  If you see anything missing, file an issue.
+A collection of DADE-related resources. If you see anything missing, file an issue.
 
-## DADE CG promotion
+## DADE-specific activities
 * What Happens to Your Data After You Die? EIC 2025 interview with The Paypers on [YouTube](https://www.youtube.com/watch?v=UkXLInFt0rs&list=PLAHx0q7WHPtQnCOONB4e6kT0tT2KbqHkB&index=3)
+* [Notes from DADE session at IIW40](https://docs.google.com/document/d/1B6chmzzz5qApY7BLCdVwUhC83a4ZjAdUXPnwQChwQ2w/edit?tab=t.0)
 
 ## Persistent resources
+
+### Dot-orgs, government agencies, and legal resources
 * [Digital Legacy Association](https://digitallegacyassociation.org)
     * Their [2024 Digital Death Survey](https://digitallegacyassociation.org/about/reports-2/)
-
-### Dot-orgs and agencies
 * [UK National Association of Funeral Directors](https://www.nafd.org.uk)
 * [US Social Security Admin Death Information Request info](https://www.ssa.gov/dataexchange/request_dmf.html)
 * [Australian Death Notification Service](https://deathnotification.gov.au)
-( [[Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/) at U Colorado Boulder
+* [Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/) at U Colorado Boulder
+* [Permanent.org](https://permanent.org)
+* [Digital Fiduciary](https://digitalfiduciary.org)
+* [NAIC.org life insurance policy locator](https://eapps.naic.org/life-policy-locator/#/welcome)
+* New York State warning on [After Death "Ghosting" Scam](https://dos.ny.gov/after-death-ghosting-scam)
+* [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
+* [What is RUFADAA - Everything You Need to Know](https://trustandwill.com/learn/what-is-rufadaa) - background on the Revised Uniform Fiduciary Access to Digital Assets Act
+    * Potential CA version: [California Code, Probate Code - PROB § 873](https://codes.findlaw.com/ca/probate-code/prob-sect-873/)
 
 ### Companies
 * Debra Bassett, [digital afterlife consultant](https://www.linkedin.com/in/debra-bassett-025a8b1/)
+    * Her Digital Memory Box [service](https://digitalmemorybox.co.uk)
 * Bequest.com [digital vault service](https://bequest.com/digital-vault)
+* [Consent Matrix](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
+* Empathy.com [service](https://www.empathy.com)
+    * Reviewed by a CG member [here](https://github.com/openid/death-and-the-digital-estate/issues/40)
+* Eternal.me [platform](https://eternal.me)
 * FinalDocx [service](https://finaldocx.ca) in Canada
-* Digital Memory Box [service](https://digitalmemorybox.co.uk) from Debra Bassett
+* [I Live On](https://i-live-on.com/)
+* [The Nokbox - a next-of-kin box](https://www.thenokbox.com)
 
 ### Reads
 * Michelle Desmond's work
     * [On Grief and Death blog](https://ongriefanddeath.com)
     * Death and Other Stories [book](https://www.amazon.com/dp/B0DKP5YQTD?ref_=k4w_oembed_ioPqsnxom5bG2T&tag=kpembed-20&linkCode=kpe)
 * Digital Afterlife: Death Matters in a Digital Age [book](https://www.amazon.com/Digital-Afterlife-Artificial-Intelligence-Robotics-ebook/dp/B07Z6PBZCL/ref=tmm_kin_swatch_0)
-
-### Background info
+* Book by Eternal.me principal Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
 * Thanatology [definition](https://en.wikipedia.org/wiki/Thanatology)
 
-* [Permanent.org](https://permanent.org)
-* [I Live On](https://i-live-on.com/)
-* Eternal.me [platform](https://eternal.me)
-    * Book by one of its principals, Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
+### Protocols, specs, and standards
+* [GenWealth crypto inheritance protocol](https://genwealth.app/)
+* [In Memorium: acknowledging key contributors](https://datatracker.ietf.org/doc/html/draft-richardson-in-memorium-00) I-D at IETF on 22 Jun 2025
 * OAuth Security Workshop Delegated Authorization [deck1] and [deck2](https://oidf.slack.com/archives/C07KQP3DMR7/p1744987476377149) and [notes](https://docs.google.com/document/d/1UycScHJP1yMhINdHLHLgoDwHLtIntHoUevmL3hjUJOA/edit?tab=t.0) on [OIDF Slack](https://oidf.slack.com/archives/C07KQP3DMR7/p1744987250593059)
 * [OpenID Connect Authority claims extension](https://openid.bitbucket.io/ekyc/openid-authority.html)
     * And [further info](https://bitbucket.org/openid/ekyc-ida/wiki/OSW%202025%20-%20Delegated%20Authority%20Content)
-* Identiverse 2022 talk - [Digital After Life – The Intersection of Technology, Law and Death](https://identiverse.com/video/digital-after-life-the-intersection-of-technology-law-and-death/)
-* [Pre-Dead Social Club](https://www.predeadsocialclub.com) in Brattleboro, VT, USA
-* [GenWealth crypto inheritance protocol](https://genwealth.app/)
-* [What is RUFADAA - Everything You Need to Know](https://trustandwill.com/learn/what-is-rufadaa) - background on the Revised Uniform Fiduciary Access to Digital Assets Act
-    * Potential CA version: [California Code, Probate Code - PROB § 873](https://codes.findlaw.com/ca/probate-code/prob-sect-873/)
-* [Digital Fiduciary](https://digitalfiduciary.org)
-* [Options available if a Yahoo account owner passes away](https://help.yahoo.com/kb/SLN2021.html;_ylt=AwrgNzqM7RNoegIAKqRXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny?guccounter=1)
-* [Life insurance policy locator](https://eapps.naic.org/life-policy-locator/#/welcome)
-* New York State warning on [After Death "Ghosting" Scam](https://dos.ny.gov/after-death-ghosting-scam)
-* [Notes from DADE session at IIW40](https://docs.google.com/document/d/1B6chmzzz5qApY7BLCdVwUhC83a4ZjAdUXPnwQChwQ2w/edit?tab=t.0)
-* [The Nokbox - a next-of-kin box](https://www.thenokbox.com)
-* [Consent Matrix](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
 
-## Events
+### Legacy contact resources
+* [Options available if a Yahoo account owner passes away](https://help.yahoo.com/kb/SLN2021.html;_ylt=AwrgNzqM7RNoegIAKqRXNyoA;_ylu=Y29sbwNncTEEcG9zAzEEdnRpZAMEc2VjA3Ny?guccounter=1)
+
+## Events and gatherings
 * [2025 Sydney Festival of Death and Dying ("Deathfest")](https://deathfest.sydney/new-products-1/p/3eqore1gptq2qepiq2eikmhhjl3k7k-d2a9p) on 22-23 Nov 2025
 * [Revolution Against Aging and Death Festival ("RAADfest")](https://www.raadfest.com) on 10-13 Jul 2025
+* [Pre-Dead Social Club](https://www.predeadsocialclub.com) in Brattleboro, VT, USA
 
 ## Internet commentary and research
 Note: Paywalled articles are generally not linked.
 
-### 2025Q3
-
 ### 2025Q2
+* [A Loved One Dies. No One Knows Their Passwords. Here’s What to Do.](https://www.nytimes.com/wirecutter/reviews/advice-password-recovery-after-death/) in NY Times 25 Jun 2025
 * [Dead congressman promotes candidate for his seat on social media](https://www.axios.com/2025/06/24/gerry-connolly-james-walkinshaw-dead-social-media) on 24 Jun 2025
-* [In Memorium: acknowledging key contributors](https://datatracker.ietf.org/doc/html/draft-richardson-in-memorium-00) I-D at IETF on 22 Jun 2025
 * [Never Say Goodbye: AI Avatars and the Brave New Frontier of Life After Death](https://www.nytimes.com/interactive/2025/06/13/magazine/ai-avatar-life-death.html) on 13 Jun 2025
 * [Thousands of Dead People Got Student Aid, Trump Admin Finds](https://www.newsweek.com/thousands-dead-people-got-student-aid-trump-admin-finds-2080007) in Newsweek on 2 Jun 2025
 * [How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) in Jun 2025
@@ -84,20 +86,15 @@ Note: Paywalled articles are generally not linked.
 * [Logging off life but living on: How AI is redefining death, memory and immortality](https://theconversation.com/logging-off-life-but-living-on-how-ai-is-redefining-death-memory-and-immortality-246306?utm_source=flipboard&utm_content=topic/technology) in The Conversation on 8 Jan 2025
 * [I SWEAR SHE ISNT DEAD, GUYS!!](https://www.reddit.com/r/legaladvice/comments/1icftss/i_swear_she_isnt_dead_guys/?share_id=-bphIlEX1jzcS4eYudrXk&utm_content=2&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1&rdt=55971) on Reddit in Jan 2025
 
-### 2024
+### 2024-2020
 * [Bryn Mawr Trust Survey Reveals Americans Value Digital Assets at $191,516 on Average, But Gaps Exist in Digital Asset Awareness and Estate Planning](https://www.bmt.com/news-insights-events/bryn-mawr-trust-survey/) in BMT on 5 Dec 2024
-* [Estate planning: Why you need to plan for your online assets](https://lifescapes.wellsfargoadvisors.com/digital-estate-plan/) in Wells Fargo Advisors on 1 Aug 2024 
+* [Estate planning: Why you need to plan for your online assets](https://lifescapes.wellsfargoadvisors.com/digital-estate-plan/) in Wells Fargo Advisors on 1 Aug 2024
+* Identiverse 2022 talk - [Digital After Life – The Intersection of Technology, Law and Death](https://identiverse.com/video/digital-after-life-the-intersection-of-technology-law-and-death/)
 
 ### 2010s
 * [Death Rights: Legal Personal Representatives of Deceased Authors and the Posthumous Exercise of Moral Rights research paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2652135) in SSRN on 28 Aug 2015
 * [DEF CON 23 - Chris Rock - I Will Kill You](https://www.youtube.com/watch?v=9FdHq3WfJgs) on 14 August 2015
 * [Dead man walking: Judge tells man he’s still legally dead](https://www.reviewjournal.com/news/nation-and-world/dead-man-walking-judge-tells-man-hes-still-legally-dead/) in Las Vegas Review-Journal on 10 Oct 2013
-
-### Undated
-* [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
-* [A Loved One Dies. No One Knows Their Passwords. Here’s What to Do.](https://www.nytimes.com/wirecutter/reviews/advice-password-recovery-after-death/)
-* [University of Colorado Boulder Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/)
-* [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
 
 ## Discussions held on #cg-dade
 ### Delegated authority mind map
