@@ -27,20 +27,23 @@ A collection of DADE-related resources. If you see anything missing, file an iss
 * Debra Bassett, [digital afterlife consultant](https://www.linkedin.com/in/debra-bassett-025a8b1/)
     * Her Digital Memory Box [service](https://digitalmemorybox.co.uk)
 * Bequest.com [digital vault service](https://bequest.com/digital-vault)
-* [Consent Matrix](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
+* Consent Matrix [service](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
 * Empathy.com [service](https://www.empathy.com)
     * Reviewed by a CG member [here](https://github.com/openid/death-and-the-digital-estate/issues/40)
 * Eternal.me [platform](https://eternal.me)
+* HERmemories [service (French)](https://hermemories.com)
 * FinalDocx [service](https://finaldocx.ca) in Canada
-* [I Live On](https://i-live-on.com/)
-* [The Nokbox - a next-of-kin box](https://www.thenokbox.com)
+* Hereafter.ai [service](https://www.hereafter.ai)
+* I Live On [service](https://i-live-on.com/)
+* The Nokbox [service](https://www.thenokbox.com)
 
-### Reads
+### Reads and listens
 * Michelle Desmond's work
     * [On Grief and Death blog](https://ongriefanddeath.com)
     * Death and Other Stories [book](https://www.amazon.com/dp/B0DKP5YQTD?ref_=k4w_oembed_ioPqsnxom5bG2T&tag=kpembed-20&linkCode=kpe)
 * Digital Afterlife: Death Matters in a Digital Age [book](https://www.amazon.com/Digital-Afterlife-Artificial-Intelligence-Robotics-ebook/dp/B07Z6PBZCL/ref=tmm_kin_swatch_0)
 * Book by Eternal.me principal Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
+* [Digital Planning Podcast](https://podcasts.apple.com/us/podcast/digital-planning-podcast/id1457378641) with Jennifer Zegel et al.
 * Thanatology [definition](https://en.wikipedia.org/wiki/Thanatology)
 
 ### Protocols, specs, and standards
@@ -61,9 +64,14 @@ A collection of DADE-related resources. If you see anything missing, file an iss
 ## Internet commentary and research
 Note: Paywalled articles are generally not linked.
 
+### 2025Q3
+* [Declared Deceased by Bank](https://www.reddit.com/r/personalfinance/comments/1lqdh37/declared_deceased_by_bank/) in Reddit in Jul 2025
+
 ### 2025Q2
+* [Digital legacy: When you die, who's going to tell the internet?](https://www.thenationalnews.com/news/2025/06/28/digital-legacy-when-you-die-whos-going-to-tell-the-internet/) in The National on 28 Jun 2025
 * [A Loved One Dies. No One Knows Their Passwords. Here’s What to Do.](https://www.nytimes.com/wirecutter/reviews/advice-password-recovery-after-death/) in NY Times 25 Jun 2025
 * [Dead congressman promotes candidate for his seat on social media](https://www.axios.com/2025/06/24/gerry-connolly-james-walkinshaw-dead-social-media) on 24 Jun 2025
+* [Seance in AI age: the ethics of 'grief tech'](https://www.koreatimes.co.kr/opinion/20250616/seance-in-ai-age-the-ethics-of-grief-tech) in The Korea Times on 17 Jun 2025
 * [Never Say Goodbye: AI Avatars and the Brave New Frontier of Life After Death](https://www.nytimes.com/interactive/2025/06/13/magazine/ai-avatar-life-death.html) on 13 Jun 2025
 * [Thousands of Dead People Got Student Aid, Trump Admin Finds](https://www.newsweek.com/thousands-dead-people-got-student-aid-trump-admin-finds-2080007) in Newsweek on 2 Jun 2025
 * [How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) in Jun 2025
