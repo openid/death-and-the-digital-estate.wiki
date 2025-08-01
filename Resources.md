@@ -5,17 +5,31 @@ A collection of DADE related resources.  In the future we will need to curate th
 ## DADE CG promotion
 * What Happens to Your Data After You Die? EIC 2025 interview with The Paypers on [YouTube](https://www.youtube.com/watch?v=UkXLInFt0rs&list=PLAHx0q7WHPtQnCOONB4e6kT0tT2KbqHkB&index=3)
 
-## Resources
+## Persistent resources
 * [Digital Legacy Association](https://digitallegacyassociation.org)
     * Their [2024 Digital Death Survey](https://digitallegacyassociation.org/about/reports-2/)
-* Michelle Desmond's work
-    * On Grief and Death [site](https://ongriefanddeath.com)
-    * Death and Other Stories [book](https://www.amazon.com/dp/B0DKP5YQTD?ref_=k4w_oembed_ioPqsnxom5bG2T&tag=kpembed-20&linkCode=kpe)
-* Digital Afterlife: Death Matters in a Digital Age [book](https://www.amazon.com/Digital-Afterlife-Artificial-Intelligence-Robotics-ebook/dp/B07Z6PBZCL/ref=tmm_kin_swatch_0)
+
+### Dot-orgs and agencies
+* [UK National Association of Funeral Directors](https://www.nafd.org.uk)
+* [US Social Security Admin Death Information Request info](https://www.ssa.gov/dataexchange/request_dmf.html)
+* [Australian Death Notification Service](https://deathnotification.gov.au)
+( [[Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/) at U Colorado Boulder
+
+### Companies
 * Debra Bassett, [digital afterlife consultant](https://www.linkedin.com/in/debra-bassett-025a8b1/)
-* Thanatology [definition](https://en.wikipedia.org/wiki/Thanatology)
 * Bequest.com [digital vault service](https://bequest.com/digital-vault)
 * FinalDocx [service](https://finaldocx.ca) in Canada
+* Digital Memory Box [service](https://digitalmemorybox.co.uk) from Debra Bassett
+
+### Reads
+* Michelle Desmond's work
+    * [On Grief and Death blog](https://ongriefanddeath.com)
+    * Death and Other Stories [book](https://www.amazon.com/dp/B0DKP5YQTD?ref_=k4w_oembed_ioPqsnxom5bG2T&tag=kpembed-20&linkCode=kpe)
+* Digital Afterlife: Death Matters in a Digital Age [book](https://www.amazon.com/Digital-Afterlife-Artificial-Intelligence-Robotics-ebook/dp/B07Z6PBZCL/ref=tmm_kin_swatch_0)
+
+### Background info
+* Thanatology [definition](https://en.wikipedia.org/wiki/Thanatology)
+
 * [Permanent.org](https://permanent.org)
 * [I Live On](https://i-live-on.com/)
 * Eternal.me [platform](https://eternal.me)
@@ -36,29 +50,54 @@ A collection of DADE related resources.  In the future we will need to curate th
 * [The Nokbox - a next-of-kin box](https://www.thenokbox.com)
 * [Consent Matrix](https://www.consentmatrix.app) - for performers wishing to have control over their name, image, likeness, and voice
 
-## Internet commentary
-* [Thousands of Dead People Got Student Aid, Trump Admin Finds](https://www.newsweek.com/thousands-dead-people-got-student-aid-trump-admin-finds-2080007) in Newsweek 2 June 2025
-* [Can Grief Bots Help Us Heal?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/95a21546-96f3-11ef-80c1-73ce627ecfb1) in Terms of Service podcast 8 April 2025
-* [5 Ways Estate Attorneys Can Bring Order to Their Clients’ Digital Asset Chaos](https://natlawreview.com/article/5-ways-estate-attorneys-can-bring-order-their-clients-digital-asset-chaos) in The National Law Review 21 March 2025 (by author from Eternal.me mentioned elsewhere)
-* [What Happens to Your Digital Footprint When You Die?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/a03fc986-96cf-11ef-aa1b-0f7c30ea3f14) in Terms of Service podcast 18 February 2025
-* [Declared dead by Service Canada, N.B. woman still trying to get life back](https://www.cbc.ca/news/canada/new-brunswick/live-woman-declared-dead-service-canada-1.7451371) in CBC News 12 Feb 2025
-* [What happens to your online accounts when you die?](https://news.ycombinator.com/item?id=42991112) in Hacker News 13 Feb 2025
-* [Data of four dead British teens may have been removed, says TikTok](https://www.bbc.com/news/articles/c5yv4j8rzzzo) in BBC News 11 Feb 2025
-* [Logging off life but living on: How AI is redefining death, memory and immortality](https://theconversation.com/logging-off-life-but-living-on-how-ai-is-redefining-death-memory-and-immortality-246306?utm_source=flipboard&utm_content=topic/technology) in The Conversation 8 Jan 2025
-* [I SWEAR SHE ISNT DEAD, GUYS!!](https://www.reddit.com/r/legaladvice/comments/1icftss/i_swear_she_isnt_dead_guys/?share_id=-bphIlEX1jzcS4eYudrXk&utm_content=2&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1&rdt=55971) on Reddit Jan 2025
-* [Bryn Mawr Trust Survey Reveals Americans Value Digital Assets at $191,516 on Average, But Gaps Exist in Digital Asset Awareness and Estate Planning](https://www.bmt.com/news-insights-events/bryn-mawr-trust-survey/) in BMT 5 December 2024
-* [Estate planning: Why you need to plan for your online assets](https://lifescapes.wellsfargoadvisors.com/digital-estate-plan/) in Wells Fargo Advisors 1 August 2024 
-* [Dead man walking: Judge tells man he’s still legally dead](https://www.reviewjournal.com/news/nation-and-world/dead-man-walking-judge-tells-man-hes-still-legally-dead/) in Las Vegas Review-Journal 10 October 2013
+## Events
+* [2025 Sydney Festival of Death and Dying ("Deathfest")](https://deathfest.sydney/new-products-1/p/3eqore1gptq2qepiq2eikmhhjl3k7k-d2a9p) on 22-23 Nov 2025
+* [Revolution Against Aging and Death Festival ("RAADfest")](https://www.raadfest.com) on 10-13 Jul 2025
+
+## Internet commentary and research
+Note: Paywalled articles are generally not linked.
+
+### 2025Q3
+
+### 2025Q2
+* [Dead congressman promotes candidate for his seat on social media](https://www.axios.com/2025/06/24/gerry-connolly-james-walkinshaw-dead-social-media) on 24 Jun 2025
+* [In Memorium: acknowledging key contributors](https://datatracker.ietf.org/doc/html/draft-richardson-in-memorium-00) I-D at IETF on 22 Jun 2025
+* [Never Say Goodbye: AI Avatars and the Brave New Frontier of Life After Death](https://www.nytimes.com/interactive/2025/06/13/magazine/ai-avatar-life-death.html) on 13 Jun 2025
+* [Thousands of Dead People Got Student Aid, Trump Admin Finds](https://www.newsweek.com/thousands-dead-people-got-student-aid-trump-admin-finds-2080007) in Newsweek on 2 Jun 2025
+* [How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) in Jun 2025
+* [Exclusive: Empathy raises $72 million Series C to tackle the agonizing logistics of death](https://fortune.com/2025/05/29/exclusive-empathy-raises-72-million-series-c-to-tackle-the-agonizing-logistics-of-death/) in Fortune on 29 May 2025
+* [Man ‘speaks to killer’ from beyond the grave in Arizona courtroom through AI video](https://www.yahoo.com/news/man-speaks-killer-beyond-grave-151228539.html) in Yahoo News on 7 May 2025
+* [Delegating your personas - as-known-as](https://www.linkedin.com/posts/jischr_identity-authentication-digitalidentity-activity-7317927601140912129-gda_/) by Jen Scheiber on LinkedIn in May 2025
 * [Never Say Die](https://cacm.acm.org/news/never-say-die/) in Communications of the ACM 14 April 2025
-* [You may think you have all the time in the world](https://www.linkedin.com/posts/debra-bassett-025a8b1_you-may-think-you-have-all-the-time-in-the-activity-7306600639634001920-DQI_/) on LinkedIn March 2025 by Debra Bassett, mentioned elsewhere
-* [How do I save my mom’s Delta Skymiles when she’s deceased?](https://www.reddit.com/r/awardtravel/comments/1jju0os/how_do_i_save_my_moms_delta_skymiles_when_shes/) on Reddit March 2025
-* [How to draft a will to avoid becoming an AI ghost—it’s not easy](https://arstechnica.com/tech-policy/2025/06/how-to-draft-a-will-to-avoid-becoming-an-ai-ghost-its-not-easy/) (June 2025)
-* [Never Say Goodbye: AI Avatars and the Brave New Frontier of Life After Death](https://www.nytimes.com/interactive/2025/06/13/magazine/ai-avatar-life-death.html)
-* [Dead congressman promotes candidate for his seat on social media](https://www.axios.com/2025/06/24/gerry-connolly-james-walkinshaw-dead-social-media)
+* [Can Grief Bots Help Us Heal?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/95a21546-96f3-11ef-80c1-73ce627ecfb1) in Terms of Service podcast on 8 Apr 2025
+
+### 2025Q1
+* [5 Ways Estate Attorneys Can Bring Order to Their Clients’ Digital Asset Chaos](https://natlawreview.com/article/5-ways-estate-attorneys-can-bring-order-their-clients-digital-asset-chaos) in The National Law Review 21 March 2025 (by author from Eternal.me mentioned elsewhere)
+* [Here’s a ‘dead’ person on Social Security in Seattle, with plenty to say](https://www.seattletimes.com/seattle-news/politics/heres-a-dead-person-on-social-security-in-seattle-with-plenty-to-say/) in The Seattle Times on 15 Mar 2025
+* [You may think you have all the time in the world](https://www.linkedin.com/posts/debra-bassett-025a8b1_you-may-think-you-have-all-the-time-in-the-activity-7306600639634001920-DQI_/) on LinkedIn in Mar 2025 by Debra Bassett, mentioned elsewhere
+* [How do I save my mom’s Delta Skymiles when she’s deceased?](https://www.reddit.com/r/awardtravel/comments/1jju0os/how_do_i_save_my_moms_delta_skymiles_when_shes/) on Reddit in Mar 2025
+* [What Happens to Your Digital Footprint When You Die?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/a03fc986-96cf-11ef-aa1b-0f7c30ea3f14) in Terms of Service podcast on 18 Feb 2025
+* [Declared dead by Service Canada, N.B. woman still trying to get life back](https://www.cbc.ca/news/canada/new-brunswick/live-woman-declared-dead-service-canada-1.7451371) in CBC News 12 Feb 2025
+* [How to Prepare for Your Digital Afterlife](https://www.nytimes.com/2025/02/12/technology/personaltech/social-media-accounts-death.html) on 12 Feb 2025
+* [What happens to your online accounts when you die?](https://news.ycombinator.com/item?id=42991112) in Hacker News on 13 Feb 2025
+* [Data of four dead British teens may have been removed, says TikTok](https://www.bbc.com/news/articles/c5yv4j8rzzzo) in BBC News on 11 Feb 2025
+* [Logging off life but living on: How AI is redefining death, memory and immortality](https://theconversation.com/logging-off-life-but-living-on-how-ai-is-redefining-death-memory-and-immortality-246306?utm_source=flipboard&utm_content=topic/technology) in The Conversation on 8 Jan 2025
+* [I SWEAR SHE ISNT DEAD, GUYS!!](https://www.reddit.com/r/legaladvice/comments/1icftss/i_swear_she_isnt_dead_guys/?share_id=-bphIlEX1jzcS4eYudrXk&utm_content=2&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1&rdt=55971) on Reddit in Jan 2025
+
+### 2024
+* [Bryn Mawr Trust Survey Reveals Americans Value Digital Assets at $191,516 on Average, But Gaps Exist in Digital Asset Awareness and Estate Planning](https://www.bmt.com/news-insights-events/bryn-mawr-trust-survey/) in BMT on 5 Dec 2024
+* [Estate planning: Why you need to plan for your online assets](https://lifescapes.wellsfargoadvisors.com/digital-estate-plan/) in Wells Fargo Advisors on 1 Aug 2024 
+
+### 2010s
+* [Death Rights: Legal Personal Representatives of Deceased Authors and the Posthumous Exercise of Moral Rights research paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2652135) in SSRN on 28 Aug 2015
+* [DEF CON 23 - Chris Rock - I Will Kill You](https://www.youtube.com/watch?v=9FdHq3WfJgs) on 14 August 2015
+* [Dead man walking: Judge tells man he’s still legally dead](https://www.reviewjournal.com/news/nation-and-world/dead-man-walking-judge-tells-man-hes-still-legally-dead/) in Las Vegas Review-Journal on 10 Oct 2013
+
+### Undated
 * [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
-* [How to Prepare for Your Digital Afterlife](https://www.nytimes.com/2025/02/12/technology/personaltech/social-media-accounts-death.html)
 * [A Loved One Dies. No One Knows Their Passwords. Here’s What to Do.](https://www.nytimes.com/wirecutter/reviews/advice-password-recovery-after-death/)
 * [University of Colorado Boulder Digital Legacy Clinic](https://www.colorado.edu/center/digital-legacy/)
+* [State-by-State Digital Estate Planning Laws](https://www.everplans.com/articles/state-by-state-digital-estate-planning-laws)
 
 ## Discussions held on #cg-dade
 ### Delegated authority mind map
