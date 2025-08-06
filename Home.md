@@ -14,7 +14,10 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings
 
-- 2025-07-23 3:00 PM PDT
+- 2025-08-08 7:00 AM PDT
+- 2025-08-20 3:00 PM PDT
+- 2025-09-05 7:00 AM PDT
+- 2025-09-17 3:00 PM PDT
 
 
 ## Organizing DADE Resources
