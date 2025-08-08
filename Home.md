@@ -14,7 +14,6 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings
 
-- 2025-08-08 7:00 AM PDT
 - 2025-08-20 3:00 PM PDT
 - 2025-09-05 7:00 AM PDT
 - 2025-09-17 3:00 PM PDT
@@ -25,6 +24,7 @@ See the list of [resources](https://github.com/openid/death-and-the-digital-esta
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order.
+- [August 8, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9008%E2%80%908-Minutes)
 - [July 23, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9007%E2%80%9023-Minutes)
 - [July 11, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9007%E2%80%9011-Minutes)
 - [June 25, 2025](https://github.com/openid/death-and-the-digital-estate/wiki/2025%E2%80%9006%E2%80%9025-Minutes)
