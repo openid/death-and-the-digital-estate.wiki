@@ -95,6 +95,7 @@ Note: Paywalled articles are generally not linked.
 * [I SWEAR SHE ISNT DEAD, GUYS!!](https://www.reddit.com/r/legaladvice/comments/1icftss/i_swear_she_isnt_dead_guys/?share_id=-bphIlEX1jzcS4eYudrXk&utm_content=2&utm_medium=ios_app&utm_name=ioscss&utm_source=share&utm_term=1&rdt=55971) on Reddit in Jan 2025
 
 ### 2024-2020
+* [How to Manage Your Digital Risk](https://github.com/user-attachments/files/21907480/How.To.Manage.Your.Digital.Risk.pdf) presentation contributed by DADE participant Helen Patton, published Oct 2024
 * [Bryn Mawr Trust Survey Reveals Americans Value Digital Assets at $191,516 on Average, But Gaps Exist in Digital Asset Awareness and Estate Planning](https://www.bmt.com/news-insights-events/bryn-mawr-trust-survey/) in BMT on 5 Dec 2024
 * [Estate planning: Why you need to plan for your online assets](https://lifescapes.wellsfargoadvisors.com/digital-estate-plan/) in Wells Fargo Advisors on 1 Aug 2024
 * Identiverse 2022 talk - [Digital After Life – The Intersection of Technology, Law and Death](https://identiverse.com/video/digital-after-life-the-intersection-of-technology-law-and-death/)
