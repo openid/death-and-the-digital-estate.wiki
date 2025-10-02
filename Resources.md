@@ -42,7 +42,7 @@ A collection of DADE-related resources. If you see anything missing, file an iss
     * [On Grief and Death blog](https://ongriefanddeath.com)
     * Death and Other Stories [book](https://www.amazon.com/dp/B0DKP5YQTD?ref_=k4w_oembed_ioPqsnxom5bG2T&tag=kpembed-20&linkCode=kpe)
 * Digital Afterlife: Death Matters in a Digital Age [book](https://www.amazon.com/Digital-Afterlife-Artificial-Intelligence-Robotics-ebook/dp/B07Z6PBZCL/ref=tmm_kin_swatch_0)
-* Book by Eternal.me principal Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
+* Book by Jennifer Zegel: [Digital Asset Entanglement: Unraveling the Intersection of Estate Laws & Technology in the U.S. and Canada](https://store.lexisnexis.com/en-us/products/digital-asset-entanglement-unraveling-the-intersection-of-estate-laws-technology-in-the-us-and-canada-grpsku07491.html)
 * [Digital Planning Podcast](https://podcasts.apple.com/us/podcast/digital-planning-podcast/id1457378641) with Jennifer Zegel et al.
 * Thanatology [definition](https://en.wikipedia.org/wiki/Thanatology)
 
@@ -82,7 +82,7 @@ Note: Paywalled articles are generally not linked.
 * [Can Grief Bots Help Us Heal?](https://www.cnn.com/audio/podcasts/terms-of-service-with-clare-duffy/episodes/95a21546-96f3-11ef-80c1-73ce627ecfb1) in Terms of Service podcast on 8 Apr 2025
 
 ### 2025Q1
-* [5 Ways Estate Attorneys Can Bring Order to Their Clients’ Digital Asset Chaos](https://natlawreview.com/article/5-ways-estate-attorneys-can-bring-order-their-clients-digital-asset-chaos) in The National Law Review 21 March 2025 (by author from Eternal.me mentioned elsewhere)
+* [5 Ways Estate Attorneys Can Bring Order to Their Clients’ Digital Asset Chaos](https://natlawreview.com/article/5-ways-estate-attorneys-can-bring-order-their-clients-digital-asset-chaos) in The National Law Review 21 March 2025 (by Jennifer Zegel)
 * [Here’s a ‘dead’ person on Social Security in Seattle, with plenty to say](https://www.seattletimes.com/seattle-news/politics/heres-a-dead-person-on-social-security-in-seattle-with-plenty-to-say/) in The Seattle Times on 15 Mar 2025
 * [You may think you have all the time in the world](https://www.linkedin.com/posts/debra-bassett-025a8b1_you-may-think-you-have-all-the-time-in-the-activity-7306600639634001920-DQI_/) on LinkedIn in Mar 2025 by Debra Bassett, mentioned elsewhere
 * [How do I save my mom’s Delta Skymiles when she’s deceased?](https://www.reddit.com/r/awardtravel/comments/1jju0os/how_do_i_save_my_moms_delta_skymiles_when_shes/) on Reddit in Mar 2025
