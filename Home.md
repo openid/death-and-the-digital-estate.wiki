@@ -12,10 +12,11 @@ All meeting information is available on the [OpenID Foundation Calendar](https:/
 
 Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting's agenda will appear here in the days before a DADE CG meeting.
 
-## Upcoming Meetings
+## Upcoming Meetings 
 
-- 2025-09-17 3:00 PM PDT
-
+- 2025-10-31 7:00 AM PDT
+- 2025-11-12 3:00 PM PDT
+- 2025-12-10 7:00 AM PDT
 
 ## Organizing DADE Resources
 See the list of [resources](https://github.com/openid/death-and-the-digital-estate/wiki/Resources) where DADE CG is collecting relevant links, discussions, or information.  
