@@ -9,14 +9,14 @@ The following conferences have been pulled from Heather Flanagan's [2026 List of
 * [EIC](https://www.kuppingercole.com/events/eic2026) (Berlin, DE), 19-22 May
   * Eve, Dean, Mike
 * [OAuth Security Workshop](https://oauth.secworkshop.events/startseite) (Leipzig, DE), 27-29 May
-  *
+  * TBD
 * [Identiverse](https://identiverse.com/) (Las Vegas, US), 15-18 June
   * Eve, Mike
 * [Identity Week - US](https://www.terrapinn.com/exhibition/identity-week-america/index.stm) (Washington, DC, US), 2-3 September
   * Dean
 * [Authenticate](https://authenticatecon.com/) (Carlsbad, CA, US), 19-21 October
-  *
+  * TBD
 * [Internet Identity Workshop](https://internetidentityworkshop.com/) (Mountain View, US), 3-5 November
-  * 
+  *  TBD
 * [Gartner IAM US](https://www.gartner.com/en/conferences/na/identity-access-management-us) (Las Vegas, NV, US), 7-9 December
-  *
+  * TBD
