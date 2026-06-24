@@ -14,14 +14,15 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings 
 
-- 2026-02-04 03:00 PM PST (GMT-8)
-- 2026-02-20 07:00 AM PST (GMT-8)
+   * June 24, 2026 3:00 PM PDT (GMT-7)
+   * July 10, 2026 7:00 AM PDT (GMT-7)
 
 ## Organizing DADE Resources
 See the list of [resources](https://github.com/openid/death-and-the-digital-estate/wiki/Resources) where DADE CG is collecting relevant links, discussions, or information.  
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order.
+- [June 12, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9006%E2%80%9012-Minutes)
 - [May 15, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9005%E2%80%9014-Minutes)
 - [March 4, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9003%E2%80%9004-Minutes)
 - [January 23, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9001%E2%80%9023-Minutes)
