@@ -14,7 +14,7 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings 
 
-   * July 22, 2026 3:00 PM PDT (GMT-7)
+   * September 16, 2026 3:00 PM PDT (GMT-7)
 
 ## Organizing DADE Resources
 See the list of [resources](https://github.com/openid/death-and-the-digital-estate/wiki/Resources) where DADE CG is collecting relevant links, discussions, or information.  
