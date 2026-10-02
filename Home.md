@@ -21,6 +21,7 @@ See the list of [resources](https://github.com/openid/death-and-the-digital-esta
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order. 
+- [October 2, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9010%E2%80%9002-Minutes)
 - [September 16, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9009%E2%80%9016-Minutes)
 - [September 4, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9009%E2%80%9004-Minutes)
 - [August 19, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9008%E2%80%9019-Minutes)
