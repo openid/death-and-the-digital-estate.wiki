@@ -16,6 +16,10 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
    * October 14, 2026 3:00 PM PDT (GMT-7)
 
+## Publications
+- [The Unfinished Digital Estate: Culture, Law, and Technology After Death](https://openid.net/wp-content/uploads/2026/03/The-Unfinished-Digital-Estate-Final.pdf) (PDF, March 3, 2026) - the DADE CG whitepaper ([announcement](https://openid.net/open-for-comment-the-unfinished-digital-estate/))
+- [Digital Estate Planning Guide](https://openid.net/wp-content/uploads/2026/03/Digital-Estate-Planning-Guide-1.pdf) (PDF, March 3, 2026) - the practical companion guide
+
 ## Organizing DADE Resources
 See the list of [resources](https://github.com/openid/death-and-the-digital-estate/wiki/Resources) where DADE CG is collecting relevant links, discussions, or information.  
 

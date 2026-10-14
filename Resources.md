@@ -3,6 +3,8 @@
 A collection of DADE-related resources. If you see anything missing, file an issue.
 
 ## DADE-specific activities
+* [The Unfinished Digital Estate: Culture, Law, and Technology After Death](https://openid.net/wp-content/uploads/2026/03/The-Unfinished-Digital-Estate-Final.pdf) (PDF, March 3, 2026) - DADE CG whitepaper, eds. Heather Flanagan, Mike Kiser, Dean H. Saxe. [Announcement](https://openid.net/open-for-comment-the-unfinished-digital-estate/)
+* [Digital Estate Planning Guide](https://openid.net/wp-content/uploads/2026/03/Digital-Estate-Planning-Guide-1.pdf) (PDF, March 3, 2026) - practical companion to the whitepaper, for individuals and the professionals who advise them
 * What Happens to Your Data After You Die? EIC 2025 interview with The Paypers on [YouTube](https://www.youtube.com/watch?v=UkXLInFt0rs&list=PLAHx0q7WHPtQnCOONB4e6kT0tT2KbqHkB&index=3)
 * [Notes from DADE session at IIW40](https://docs.google.com/document/d/1B6chmzzz5qApY7BLCdVwUhC83a4ZjAdUXPnwQChwQ2w/edit?tab=t.0)
 
