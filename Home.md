@@ -14,7 +14,7 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings 
 
-   * November 11, 2026 3:00 PM PST (GMT-8)
+   * November 20, 2026 7:00 AM PST (GMT-8)
 
 ## Publications
 - [The Unfinished Digital Estate: Culture, Law, and Technology After Death](https://openid.net/wp-content/uploads/2026/03/The-Unfinished-Digital-Estate-Final.pdf) (PDF, March 3, 2026) - the DADE CG whitepaper ([announcement](https://openid.net/open-for-comment-the-unfinished-digital-estate/))
