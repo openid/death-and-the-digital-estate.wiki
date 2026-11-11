@@ -14,7 +14,7 @@ Notepad for minutes: https://hackmd.io/uJgxxlm-QcS8SD6r8kXTLw.  The next meeting
 
 ## Upcoming Meetings 
 
-   * October 30, 2026 7:00 AM PDT (GMT-7)
+   * November 11, 2026 3:00 PM PST (GMT-8)
 
 ## Publications
 - [The Unfinished Digital Estate: Culture, Law, and Technology After Death](https://openid.net/wp-content/uploads/2026/03/The-Unfinished-Digital-Estate-Final.pdf) (PDF, March 3, 2026) - the DADE CG whitepaper ([announcement](https://openid.net/open-for-comment-the-unfinished-digital-estate/))
@@ -25,6 +25,7 @@ See the list of [resources](https://github.com/openid/death-and-the-digital-esta
 
 ## [Meeting Notes](#notes)
 Meeting notes are available below in reverse chronological order. 
+- [October 30, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9010%E2%80%9030-Minutes)
 - [October 14, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9010%E2%80%9014-Minutes)
 - [October 2, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9010%E2%80%9002-Minutes)
 - [September 16, 2026](https://github.com/openid/death-and-the-digital-estate/wiki/2026%E2%80%9009%E2%80%9016-Minutes)
