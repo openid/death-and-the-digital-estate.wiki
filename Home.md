@@ -4,9 +4,10 @@
 
 DADE Meetings alternate between two time slots, meeting once every two weeks:
 
-- Wednesday at 3PM Pacific Time
-- Friday at 7AM Pacific Time 
-- [Pacific Time](https://time.is/PT) is GMT-8 during North American winter (roughly end of October to early March), GMT-7 during summer
+- Wednesday at 3PM Pacific Time — **23:00 UTC** in North American winter, **22:00 UTC** in summer
+- Friday at 7AM Pacific Time — **15:00 UTC** in North American winter, **14:00 UTC** in summer
+- [Pacific Time](https://time.is/PT) is GMT-8 during North American winter (roughly early November to mid March), GMT-7 during summer
+- Note for participants outside North America: the slots are anchored to Pacific Time, so the UTC time shifts by an hour at the US clock changes — **14 March 2027** (to the summer times above) and the following November. Clock changes elsewhere are not aligned with these dates, so your local time may shift twice a year at different moments.
 
 All meeting information is available on the [OpenID Foundation Calendar](https://openid.net/calendar/) 
 
